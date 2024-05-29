@@ -7,7 +7,11 @@
         {
             "name": "sos_project",
             "request": "launch",
-            "type": "dart"
+            "type": "dart",
+            "args": [
+                "--dart-define-from-file",
+                "config/config.json",
+            ]
         },
         {
             "name": "sos_project (profile mode)",
