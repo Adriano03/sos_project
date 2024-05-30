@@ -1,5 +1,5 @@
 import 'package:bloc/bloc.dart';
-import 'package:sos_project/src/services/auth_service.dart';
+import 'package:sos_project/src/services/auth/auth_service.dart';
 
 import 'splash_state.dart';
 

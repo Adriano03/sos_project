@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import 'package:sos_project/src/data/models/user_model.dart';
 
 import './location_repository.dart';
 
@@ -15,7 +16,6 @@ class LocationRepositoryImpl implements LocationRepository {
       data: {'sessionToken': sessionToken, 'latitude': latitude, 'longitude': longitude},
     );
     if (response.statusCode == 200) {
-      print(response.data);
       return true;
     }
     return false;
@@ -25,19 +25,22 @@ class LocationRepositoryImpl implements LocationRepository {
   Future<bool> distressOff({required String sessionToken}) async {
     final response = await dio.post('/distressOff', data: {'sessionToken': sessionToken});
     if (response.statusCode == 200) {
-      print(response.data);
       return true;
     }
     return false;
   }
 
   @override
-  Future<bool> nearby({required String sessionToken}) async {
-    final response = await dio.post('/getNearby', data: {'sessionToken': sessionToken});
+  Future<List<UserModel>?> nearby({required String sessionToken}) async {
+    final response = await dio.post('/getNearby', data: {
+      'sessionToken': sessionToken,
+      'range': 100,
+    });
     if (response.statusCode == 200) {
-      print(response.data);
-      return true;
+      final List users = response.data['result']['nearbyLocations'];
+
+      return users.map((nearby) => UserModel.fromMap(nearby['user'])).toList();
     }
-    return false;
+    return null;
   }
 }

@@ -14,6 +14,7 @@ class _MapButtonState extends State<MapButton> {
     return FloatingActionButton.small(
       heroTag: 'mat_button',
       onPressed: () => showModalBottomSheet(
+        showDragHandle: true,
         context: context,
         builder: (context) => const MapModule(),
       ),

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "868842418146",
+    "project_id": "sos-project-23832",
+    "storage_bucket": "sos-project-23832.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868842418146:android:26d7904b316ecbfe45d3bb",
+        "android_client_info": {
+          "package_name": "br.com.sos_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaXtjC3qdg6e1DaNf-1CCaIA_p25svFek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

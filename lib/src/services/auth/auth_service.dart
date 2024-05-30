@@ -1,6 +1,6 @@
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
-import '../data/models/user_model.dart';
-import '../repositories/user/user_repository.dart';
+import '../../data/models/user_model.dart';
+import '../../repositories/user/user_repository.dart';
 
 class AuthService {
   UserModel? user;

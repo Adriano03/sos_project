@@ -1,13 +1,15 @@
 import 'package:asyncstate/asyncstate.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_getit/flutter_getit.dart';
-import 'package:torch_controller/torch_controller.dart';
+import 'package:sos_project/src/app_configuration.dart';
 import 'src/core/bindings/app_binding.dart';
 import 'src/features/home/home_module.dart';
 import 'src/features/splash/splash_module.dart';
 
-void main() {
-  TorchController().initialize();
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await AppConfiguration.initialize();
+
   runApp(const MyApp());
 }
 
@@ -24,6 +26,8 @@ class MyApp extends StatelessWidget {
       ],
       builder: (context, routes, flutterGetItNavObserver) => AsyncStateBuilder(
         builder: (asyncNavigatorObserver) => MaterialApp(
+          title: 'SOS',
+          debugShowCheckedModeBanner: false,
           routes: routes,
           navigatorObservers: [flutterGetItNavObserver, asyncNavigatorObserver],
         ),
@@ -31,4 +35,3 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-//! 3:27:44

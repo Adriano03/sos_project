@@ -59,7 +59,7 @@ class UserModel {
       name: map['name'] ?? '',
       visible: map['visible'] ?? false,
       sessionToken: map['sessionToken'] ?? '',
-      distance: (map['distance'] as double?)?.toDouble() ?? 0.0,
+      distance: (map['distance'] as num?)?.toDouble() ?? 0.0,
       members: (map['integrantes'] as List? ?? []).map((e) => MemberModel.fromMap(e)).toList(),
     );
   }

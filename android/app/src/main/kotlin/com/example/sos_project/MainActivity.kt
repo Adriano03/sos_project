@@ -1,4 +1,4 @@
-package com.example.sos_project
+package br.com.sos_project
 
 import io.flutter.embedding.android.FlutterActivity
 
