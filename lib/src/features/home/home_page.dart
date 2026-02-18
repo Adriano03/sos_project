@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:audioplayers/audioplayers.dart';
+import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_getit/flutter_getit.dart';
@@ -76,6 +77,8 @@ class _HomePageState extends State<HomePage> {
                 backgroundColor != null ? Colors.transparent : Theme.of(context).colorScheme.inversePrimary,
             leading: IconButton.filled(
               onPressed: () {
+                final analytics = FirebaseAnalytics.instance;
+                analytics.logShare(contentType: 'contentTypeTeste', itemId: 'itemIdTeste', method: 'methodTeste');
                 showModalBottomSheet(
                   showDragHandle: true,
                   isScrollControlled: true,

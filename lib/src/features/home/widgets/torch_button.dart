@@ -1,3 +1,4 @@
+import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:flutter/material.dart';
 import 'package:torch_controller/torch_controller.dart';
 
@@ -18,6 +19,12 @@ class _TorchButtonState extends State<TorchButton> {
       heroTag: 'torch_button',
       backgroundColor: enabled ? Colors.yellow : Colors.black,
       onPressed: () {
+        final analytics = FirebaseAnalytics.instance;
+
+        analytics.logEvent(
+          name: 'torch_button_pressed',
+          parameters: {'enabled': enabled.toString()},
+        );
         setState(() {
           enabled = !enabled;
           controller.toggle();

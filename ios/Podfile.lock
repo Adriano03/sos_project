@@ -49,6 +49,8 @@ PODS:
     - Flutter
   - geolocator_apple (1.2.0):
     - Flutter
+  - GoogleAnalytics (3.23.0):
+    - GoogleUtilities/UserDefaults (~> 7.11)
   - GoogleAppMeasurement (10.25.0):
     - GoogleAppMeasurement/AdIdSupport (= 10.25.0)
     - GoogleUtilities/AppDelegateSwizzler (~> 7.11)
@@ -69,6 +71,9 @@ PODS:
     - GoogleUtilities/Network (~> 7.11)
     - "GoogleUtilities/NSData+zlib (~> 7.11)"
     - nanopb (< 2.30911.0, >= 2.30908.0)
+  - GoogleTagManager (7.4.6):
+    - FirebaseAnalytics (< 12.0, >= 10.0)
+    - GoogleAnalytics (~> 3.23)
   - GoogleUtilities/AppDelegateSwizzler (7.13.3):
     - GoogleUtilities/Environment
     - GoogleUtilities/Logger
@@ -116,6 +121,7 @@ DEPENDENCIES:
   - Flutter (from `Flutter`)
   - flutter_secure_storage (from `.symlinks/plugins/flutter_secure_storage/ios`)
   - geolocator_apple (from `.symlinks/plugins/geolocator_apple/ios`)
+  - GoogleTagManager
   - path_provider_foundation (from `.symlinks/plugins/path_provider_foundation/darwin`)
   - torch_controller (from `.symlinks/plugins/torch_controller/ios`)
 
@@ -126,7 +132,9 @@ SPEC REPOS:
     - FirebaseCore
     - FirebaseCoreInternal
     - FirebaseInstallations
+    - GoogleAnalytics
     - GoogleAppMeasurement
+    - GoogleTagManager
     - GoogleUtilities
     - nanopb
     - PromisesObjC
@@ -161,13 +169,15 @@ SPEC CHECKSUMS:
   Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
   flutter_secure_storage: d33dac7ae2ea08509be337e775f6b59f1ff45f12
   geolocator_apple: 6cbaf322953988e009e5ecb481f07efece75c450
+  GoogleAnalytics: 9e360c5cfffa536ff64dc383bc468577b7ba5c5d
   GoogleAppMeasurement: 9abf64b682732fed36da827aa2a68f0221fd2356
+  GoogleTagManager: 9ef072dc46718db4b2ef5b801a32a6946efbaafb
   GoogleUtilities: ea963c370a38a8069cc5f7ba4ca849a60b6d7d15
   nanopb: 438bc412db1928dac798aa6fd75726007be04262
   path_provider_foundation: 2b6b4c569c0fb62ec74538f866245ac84301af46
   PromisesObjC: f5707f49cb48b9636751c5b2e7d227e43fba9f47
   torch_controller: b9e6c3deaf9a6092aad39e48d3e0210e573f2505
 
-PODFILE CHECKSUM: 819463e6a0290f5a72f145ba7cde16e8b6ef0796
+PODFILE CHECKSUM: 3b419374e6e0992ba5d17192fc8041938aeb7be7
 
 COCOAPODS: 1.15.2

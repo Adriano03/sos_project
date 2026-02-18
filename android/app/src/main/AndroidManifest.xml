@@ -6,6 +6,18 @@
         android:label="sos_project"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+        <!-- INÍCIO CONFIG GTM -->
+        <activity
+        android:name="com.google.android.gms.tagmanager.TagManagerPreviewActivity"
+        android:noHistory="true"> <!-- optional, removes previewActivity from activity stack. -->
+        <intent-filter>
+            <data android:scheme="tagmanager.c.br.com.sos_project" />
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.DEFAULT" />
+            <category android:name="android.intent.category.BROWSABLE"/>
+        </intent-filter>
+        </activity>
+        <!-- FIM CONFIG GTM -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
